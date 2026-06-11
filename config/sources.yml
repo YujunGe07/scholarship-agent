@@ -1,0 +1,35 @@
+sources:
+  - name: Scholarship America
+    url: https://scholarshipamerica.org/students/browse-scholarships/
+    parser: scholarship_america
+
+  - name: College Board BigFuture
+    url: https://bigfuture.collegeboard.org/scholarship-search
+    parser: bigfuture
+    results_per_term: 8
+    search_terms:
+      - Stanford University
+      - California
+      - Los Angeles
+      - computer science
+      - artificial intelligence
+      - STEM
+      - women in STEM
+      - first generation
+      - low income
+      - Asian American
+      - leadership
+      - community service
+      - entrepreneurship
+      - research
+
+  - name: Scholarships.com
+    url: https://www.scholarships.com/
+    parser: scholarships_com
+
+  # Add more scholarship listing pages here. The generic parser works best on
+  # pages with repeated scholarship cards that include links, deadlines, and
+  # award amounts in nearby text.
+  # - name: Example Foundation
+  #   url: https://example.org/scholarships
+  #   parser: generic

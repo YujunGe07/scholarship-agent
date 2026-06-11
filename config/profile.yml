@@ -1,0 +1,60 @@
+# Use this file to tune the "good fit" score. All fields are optional.
+student:
+  name: Yujun Ge
+  student_type: incoming college freshman
+  school: Stanford University
+  intended_major: Computer Science, AI, STEM
+  location: California, Los Angeles County
+  states:
+    - California
+    - Los Angeles County
+    - National
+  institutions:
+    - Four-Year University
+  keywords:
+    - Computer Science
+    - CS
+    - AI
+    - artificial intelligence
+    - computer vision
+    - STEM
+    - first generation
+    - low income
+    - financial need
+    - female
+    - women
+    - women in STEM
+    - Asian American
+    - California
+    - Los Angeles County
+    - community service
+    - research
+    - entrepreneurship
+    - tennis
+    - nonprofit
+    - coding education
+    - leadership
+
+filters:
+  include_closed: false
+  minimum_fit_score: 0
+  disqualifying_keywords:
+    - Chipola College
+    - Florida resident
+    - resident of Florida
+    - residents of Florida
+    - Jackson County, Florida
+    - Calhoun County, Florida
+    - Holmes County, Florida
+    - Liberty County, Florida
+    - Washington County, Florida
+    - graduating seniors from high schools in
+    - graduate student
+    - graduate-level
+    - master's
+    - doctoral
+    - rising junior
+    - rising juniors
+    - rising senior
+    - rising seniors
+    - Must be Black or African American
